@@ -1,0 +1,1 @@
+local_projects repository has projects using turtle graphics, tkinter, smtplib, api calls
